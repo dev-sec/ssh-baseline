@@ -38,11 +38,14 @@ class SshCrypto < Inspec.resource(1)
   end
 
   def valid_kexs
+    kex99 = 'mlkem768x25519-sha256,sntrup761x25519-sha512@openssh.com,curve25519-sha256@libssh.org,diffie-hellman-group-exchange-sha256'
     kex85 = 'sntrup761x25519-sha512@openssh.com,curve25519-sha256@libssh.org,diffie-hellman-group-exchange-sha256'
     kex80 = 'sntrup4591761x25519-sha512@tinyssh.org,curve25519-sha256@libssh.org,diffie-hellman-group-exchange-sha256'
     kex66 = 'curve25519-sha256@libssh.org,diffie-hellman-group-exchange-sha256'
     kex59 = 'diffie-hellman-group-exchange-sha256'
-    if ssh_version >= 8.5
+    if ssh_version >= 9.9
+      kex99
+    elsif ssh_version >= 8.5
       kex85
     elsif ssh_version >= 8.0
       kex80
