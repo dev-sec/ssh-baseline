@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.8.2](https://github.com/dev-sec/ssh-baseline/tree/2.8.2) (2026-12-25)
+
+[Full Changelog](https://github.com/dev-sec/ssh-baseline/compare/2.8.1...2.8.2)
+
+**Merged pull requests:**
+
+- Expect mlkem768x25519-sha256 first in the kex list for OpenSSH 9.9+ [\#221](https://github.com/dev-sec/ssh-baseline/pull/221) ([Danielshd](https://github.com/Danielshd))
+
 ## [2.8.1](https://github.com/dev-sec/ssh-baseline/tree/2.8.1) (2024-08-21)
 
 [Full Changelog](https://github.com/dev-sec/ssh-baseline/compare/2.8.0...2.8.1)
